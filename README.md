@@ -6,6 +6,16 @@ The project was developed using Vanilla JavaScript. The HTML and CSS files were 
 
 ### Screenshots
 
+<img width="1919" height="944" alt="image" src="https://github.com/user-attachments/assets/f6b05b45-9f5f-49d1-bd24-72103b8d47c5" />
+<img width="1900" height="679" alt="image" src="https://github.com/user-attachments/assets/3e092b19-d52c-44d9-92f6-7fdd9755615c" />
+<img width="1129" height="109" alt="image" src="https://github.com/user-attachments/assets/484386a9-4b2b-47bc-b697-13ae4fe144c1" />
+
+
+### TECH STACK
+- HTML
+- CSS
+- Lots of JS
+
 ### How to Use
 
 Using it is fairly simple!
