@@ -1,0 +1,59 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.toolkit {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 2147483647;
+  width: 260px;
+  padding: 24px;
+  background: #fafaf8;
+  border-radius: 18px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+h1 {
+  color: #0d0d0d;
+  font-size: 23px;
+  font-weight: 600;
+}
+
+h1 span {
+  color: #ff4b1f;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+.close-button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #0d0d0d;
+  font-size: 22px;
+}
+
+#copy-button {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  background: #ff4b1f;
+  color: #0d0d0d;
+  font-size: 14px;
+  font-weight: 500;
+}
